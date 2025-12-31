@@ -1,212 +1,57 @@
 {
   "calendar": [
-    {
-      "day": "07/01/2025",
-      "bins": ["Brown", "Blue"]
-    },
-    {
-      "day": "14/01/2025",
-      "bins": ["Brown", "Grey"]
-    },
-    {
-      "day": "21/01/2025",
-      "bins": ["Brown", "Green"]
-    },
-    {
-      "day": "28/01/2025",
-      "bins": ["Brown", "Blue"]
-    },
-    {
-      "day": "04/02/2025",
-      "bins": ["Brown", "Grey"]
-    },
-    {
-      "day": "11/02/2025",
-      "bins": ["Brown", "Green"]
-    },
-    {
-      "day": "18/02/2025",
-      "bins": ["Brown", "Blue"]
-    },
-    {
-      "day": "25/02/2025",
-      "bins": ["Brown", "Grey"]
-    },
-    {
-      "day": "04/03/2025",
-      "bins": ["Brown", "Green"]
-    },
-    {
-      "day": "11/03/2025",
-      "bins": ["Brown", "Blue"]
-    },
-    {
-      "day": "18/03/2025",
-      "bins": ["Brown", "Grey"]
-    },
-    {
-      "day": "25/03/2025",
-      "bins": ["Brown", "Green"]
-    },
-    {
-      "day": "01/04/2025",
-      "bins": ["Brown", "Blue"]
-    },
-    {
-      "day": "08/04/2025",
-      "bins": ["Brown", "Grey"]
-    },
-    {
-      "day": "15/04/2025",
-      "bins": ["Brown", "Green"]
-    },
-    {
-      "day": "22/04/2025",
-      "bins": ["Brown", "Blue"]
-    },
-    {
-      "day": "29/04/2025",
-      "bins": ["Brown", "Grey"]
-    },
-    {
-      "day": "06/05/2025",
-      "bins": ["Brown", "Green"]
-    },
-    {
-      "day": "13/05/2025",
-      "bins": ["Brown", "Blue"]
-    },
-    {
-      "day": "20/05/2025",
-      "bins": ["Brown", "Grey"]
-    },
-    {
-      "day": "27/05/2025",
-      "bins": ["Brown", "Green"]
-    },
-    {
-      "day": "03/06/2025",
-      "bins": ["Brown", "Blue"]
-    },
-    {
-      "day": "10/06/2025",
-      "bins": ["Grey"]
-    },
-    {
-      "day": "17/06/2025",
-      "bins": ["Brown", "Green"]
-    },
-    {
-      "day": "24/06/2025",
-      "bins": ["Blue"]
-    },
-    {
-      "day": "01/07/2025",
-      "bins": ["Brown", "Grey"]
-    },
-    {
-      "day": "08/07/2025",
-      "bins": ["Green"]
-    },
-    {
-      "day": "15/07/2025",
-      "bins": ["Brown", "Blue"]
-    },
-    {
-      "day": "22/07/2025",
-      "bins": ["Grey"]
-    },
-    {
-      "day": "29/07/2025",
-      "bins": ["Brown", "Green"]
-    },
-    {
-      "day": "05/08/2025",
-      "bins": ["Blue"]
-    },
-    {
-      "day": "12/08/2025",
-      "bins": ["Brown", "Grey"]
-    },
-    {
-      "day": "19/08/2025",
-      "bins": ["Green"]
-    },
-    {
-      "day": "26/08/2025",
-      "bins": ["Brown", "Blue"]
-    },
-    {
-      "day": "02/09/2025",
-      "bins": ["Grey"]
-    },
-    {
-      "day": "09/09/2025",
-      "bins": ["Brown", "Green"]
-    },
-    {
-      "day": "16/09/2025",
-      "bins": ["Blue"]
-    },
-    {
-      "day": "23/09/2025",
-      "bins": ["Brown", "Grey"]
-    },
-    {
-      "day": "30/09/2025",
-      "bins": ["Green"]
-    },
-    {
-      "day": "07/10/2025",
-      "bins": ["Brown", "Blue"]
-    },
-    {
-      "day": "14/10/2025",
-      "bins": ["Grey"]
-    },
-    {
-      "day": "21/10/2025",
-      "bins": ["Brown", "Green"]
-    },
-    {
-      "day": "28/10/2025",
-      "bins": ["Blue"]
-    },
-    {
-      "day": "04/11/2025",
-      "bins": ["Brown", "Grey"]
-    },
-    {
-      "day": "11/11/2025",
-      "bins": ["Green"]
-    },
-    {
-      "day": "18/11/2025",
-      "bins": ["Brown", "Blue"]
-    },
-    {
-      "day": "25/11/2025",
-      "bins": ["Grey"]
-    },
-    {
-      "day": "02/12/2025",
-      "bins": ["Brown", "Green"]
-    },
-    {
-      "day": "09/12/2025",
-      "bins": ["Blue"]
-    },
-    {
-      "day": "16/12/2025",
-      "bins": ["Brown", "Grey"]
-    },
-    {
-      "day": "23/12/2025",
-      "bins": ["Green"]
-    },
-    {
-      "day": "30/12/2025",
-      "bins": ["Brown", "Blue"]
-    }
+    { "day": "31/12/2025", "bins": ["Blue"] },
+    { "day": "05/01/2026", "bins": ["Grey"] },
+    { "day": "12/01/2026", "bins": ["Green"] },
+    { "day": "19/01/2026", "bins": ["Blue"] },
+    { "day": "26/01/2026", "bins": ["Grey"] },
+    { "day": "02/02/2026", "bins": ["Green"] },
+    { "day": "09/02/2026", "bins": ["Blue"] },
+    { "day": "16/02/2026", "bins": ["Grey"] },
+    { "day": "23/02/2026", "bins": ["Green"] },
+    { "day": "02/03/2026", "bins": ["Blue"] },
+    { "day": "09/03/2026", "bins": ["Grey"] },
+    { "day": "16/03/2026", "bins": ["Green"] },
+    { "day": "23/03/2026", "bins": ["Blue"] },
+    { "day": "30/03/2026", "bins": ["Grey"] },
+    { "day": "06/04/2026", "bins": ["Green"] },
+    { "day": "13/04/2026", "bins": ["Blue"] },
+    { "day": "20/04/2026", "bins": ["Grey"] },
+    { "day": "27/04/2026", "bins": ["Green"] },
+    { "day": "04/05/2026", "bins": ["Blue"] },
+    { "day": "11/05/2026", "bins": ["Grey"] },
+    { "day": "18/05/2026", "bins": ["Green"] },
+    { "day": "25/05/2026", "bins": ["Blue"] },
+    { "day": "01/06/2026", "bins": ["Grey"] },
+    { "day": "08/06/2026", "bins": ["Green"] },
+    { "day": "15/06/2026", "bins": ["Blue"] },
+    { "day": "22/06/2026", "bins": ["Grey"] },
+    { "day": "29/06/2026", "bins": ["Green"] },
+    { "day": "06/07/2026", "bins": ["Blue"] },
+    { "day": "13/07/2026", "bins": ["Grey"] },
+    { "day": "20/07/2026", "bins": ["Green"] },
+    { "day": "27/07/2026", "bins": ["Blue"] },
+    { "day": "03/08/2026", "bins": ["Grey"] },
+    { "day": "10/08/2026", "bins": ["Green"] },
+    { "day": "17/08/2026", "bins": ["Blue"] },
+    { "day": "24/08/2026", "bins": ["Grey"] },
+    { "day": "31/08/2026", "bins": ["Green"] },
+    { "day": "07/09/2026", "bins": ["Blue"] },
+    { "day": "14/09/2026", "bins": ["Grey"] },
+    { "day": "21/09/2026", "bins": ["Green"] },
+    { "day": "28/09/2026", "bins": ["Blue"] },
+    { "day": "05/10/2026", "bins": ["Grey"] },
+    { "day": "12/10/2026", "bins": ["Green"] },
+    { "day": "19/10/2026", "bins": ["Blue"] },
+    { "day": "26/10/2026", "bins": ["Grey"] },
+    { "day": "02/11/2026", "bins": ["Green"] },
+    { "day": "09/11/2026", "bins": ["Blue"] },
+    { "day": "16/11/2026", "bins": ["Grey"] },
+    { "day": "23/11/2026", "bins": ["Green"] },
+    { "day": "30/11/2026", "bins": ["Blue"] },
+    { "day": "07/12/2026", "bins": ["Grey"] },
+    { "day": "14/12/2026", "bins": ["Green"] },
+    { "day": "21/12/2026", "bins": ["Blue"] },
+    { "day": "28/12/2026", "bins": ["Grey"] }
   ]
 }
