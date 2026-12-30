@@ -47,7 +47,7 @@ function getNotificationDate(nextCollectionDate) {
 
 async function createWidget() {
     const widget = new ListWidget();
-    const nextCollectionDate = getNextDayOfTheWeek('Tuesday');
+    const nextCollectionDate = getNextDayOfTheWeek('Monday');
     const daysUntilNextCollection = dayDifference(new Date(), nextCollectionDate);
 
     const data = await new Request(dataUrl).loadJSON();
@@ -85,7 +85,7 @@ async function createWidget() {
 
     let notification = new Notification();
     notification.title = "Bin Reminder";
-    notification.body = `Your ${nextCollection.bins[0]} and ${nextCollection.bins[1]} are due tomorrow. Please put them out for collection.`;
+    notification.body = `Your ${nextCollection.bins.join(' and ')} ${nextCollection.bins.length === 1 ? 'bin is' : 'bins are'} due tomorrow. Please put them out for collection.`;
     const triggerDate = getNotificationDate(nextCollectionDate);
     // notification.setTriggerDate(triggerDate);
     // await notification.schedule();
